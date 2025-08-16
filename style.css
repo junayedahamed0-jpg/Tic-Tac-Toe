@@ -1,0 +1,97 @@
+
+
+/* Reset defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;   /* stack items vertically */
+    justify-content: flex-start;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+}
+
+h1 {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 28px;
+    color: #333;
+}
+
+/* Game container */
+.container {
+    margin-top: 30px;
+    height: 60vmin;
+    width: 60vmin;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Tic Tac Toe grid */
+.game {
+    height: 50vmin;
+    width: 50vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 14vmin;
+    width: 14vmin;
+    border-radius: 10px;
+    border: 2px solid #333;
+    font-size: 8vmin;
+    color: #b0413e;
+    background: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.box:hover {
+    background: #f0f0f0;
+}
+
+/* Button container */
+.btn-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* space between buttons */
+}
+
+#reset-btn, #newgame-btn, #winner-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #b0413e;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#reset-btn:hover, #newgame-btn:hover, #winner-btn:hover {
+  background-color: #922f2c;
+}
+
+/* Winner text */
+#winner {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+  color: green;
+}
